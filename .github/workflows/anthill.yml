@@ -2,7 +2,7 @@ name: Anthill
 
 on:
   schedule:
-    - cron: '0 * * * *'   # poll Intent every hour
+    - cron: '0 */12 * * *'  # poll Intent every 12 hours
   workflow_dispatch:         # manual trigger for testing
 
 jobs:
